@@ -6,13 +6,7 @@
 [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.patcog.2026.114294-185FA5?style=flat-square)](https://doi.org/10.1016/j.patcog.2026.114294)
 [![License](https://img.shields.io/badge/License-Apache%202.0-854F0B?style=flat-square)](LICENSE)
 
-Published in *Pattern Recognition*, 180: 114294, 2026 —
-[DOI](https://doi.org/10.1016/j.patcog.2026.114294) ·
-[ScienceDirect](https://www.sciencedirect.com/science/article/abs/pii/S0031320326012598)
 
-> **Note:** the peer-reviewed version of this work appears under the title *SCRC-Net*; this repository keeps the original working name.
-
-> **Code release status:** the implementation is being organised for release. Star or watch this repository to be notified when it lands.
 
 ## Overview
 
@@ -42,21 +36,7 @@ python train.py --config configs/hsdgnet.yaml --data-root /path/to/dataset
 python eval.py --checkpoint checkpoints/hsdgnet.pth --data-root /path/to/dataset
 ```
 
-## Citation
 
-If you find this work useful, please cite:
-
-```bibtex
-@article{qi2026scrcnet,
-  title   = {SCRC-Net: A Structure-Constrained and Representation-Consistent Network for SAR Ship Classification},
-  author  = {Qi, Yuhang and Wang, Lu and Zhao, Chunhui and Mathiopoulos, P. Takis and Ohtsuki, Tomoaki and Adachi, Fumiyuki},
-  journal = {Pattern Recognition},
-  volume  = {180},
-  pages   = {114294},
-  year    = {2026},
-  doi     = {10.1016/j.patcog.2026.114294}
-}
-```
 
 ## Contact
 
