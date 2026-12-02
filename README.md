@@ -2,9 +2,9 @@
 
 **A Hessian-Prior-Guided Sparse Directed Graph Network for SAR Ship-Wake Detection**
 
-[![Paper](https://img.shields.io/badge/Paper-Pattern%20Recognition%202026-0F6E56?style=flat-square)](https://doi.org/10.1016/j.patcog.2026.114294)
-[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.patcog.2026.114294-185FA5?style=flat-square)](https://doi.org/10.1016/j.patcog.2026.114294)
-[![License](https://img.shields.io/badge/License-Apache%202.0-854F0B?style=flat-square)](LICENSE)
+% [![Paper](https://img.shields.io/badge/Paper-Pattern%20Recognition%202026-0F6E56?style=flat-square)](https://doi.org/10.1016/j.patcog.2026.114294)
+% [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.patcog.2026.114294-185FA5?style=flat-square)](https://doi.org/10.1016/j.patcog.2026.114294)
+% [![License](https://img.shields.io/badge/License-Apache%202.0-854F0B?style=flat-square)](LICENSE)
 
 
 
